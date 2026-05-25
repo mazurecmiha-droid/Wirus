@@ -1,0 +1,2 @@
+# Wirus
+Wirus troian майнер
